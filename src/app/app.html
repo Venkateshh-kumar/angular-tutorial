@@ -3,3 +3,6 @@
 <button (click)="setToZero($event)">Click here</button>
 
 <p>{{count}}</p>
+<p>{{isAdmin? `Welcome ${name}` : `Welcome user`}}</p>
+<p>{{isAdmin? `Welcome ${myName()}` : `Welcome user`}}</p>
+<app-login></app-login>

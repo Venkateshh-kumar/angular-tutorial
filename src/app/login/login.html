@@ -1,0 +1,18 @@
+<!-- Interpolation -->
+<h3>{{title()}}</h3>
+
+<!-- Property Binding -->
+<button [disabled]="isDisable">My button</button><br>     
+
+<!-- Event Binding -->
+<button (click)="showMessage($event)">Show Message</button>
+
+<input (input) = "showText($event.target.value)">
+<p>{{userName}}</p>
+
+
+<form action="submit" (submit)="handleSubmit($event,input)">
+    <input #input type="text" placeholder="type here">
+    <button>submit</button>
+</form>
+<p>{{submittedText.toUpperCase()}}</p>

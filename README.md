@@ -57,3 +57,15 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+
+## Interpolation:
+Mainly we use this for show the text dynamically, where value assigned to any variable.
+Data flow from TS to HTML. Shown syntax like: {{}}
+
+## Property Binding
+Used to assign value to the HTML element property. Value flows from TS to HTML. 
+Shown syntax like: []
+
+## Event Binding
+Used to call a function/method on any event from HTML. Event flows from HTML to TS
