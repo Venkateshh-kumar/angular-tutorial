@@ -69,3 +69,11 @@ Shown syntax like: []
 
 ## Event Binding
 Used to call a function/method on any event from HTML. Event flows from HTML to TS
+
+## Counter App with Beginner and Advance version
+Calling all functions separately is good.
+but if you don't want seperately then use all in 1 function with conditional logic
+
+## Set & Get
+
+Setting value in Input and getting parallely through function & through event.target.value & through reference variable #ref

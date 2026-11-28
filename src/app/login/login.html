@@ -1,18 +1,38 @@
-<!-- Interpolation -->
-<h3>{{title()}}</h3>
+<!-- Counter App -->
+<!-- Beginner Version -->
+<div class="counter">
+  <span class="value">{{ actionValue }}</span>
+  <div class="btn">
+    <button (click)="add()">+</button>
+    <button (click)="subtract()">-</button>
+    <button (click)="reset()">Reset</button>
+  </div>
+</div>
 
-<!-- Property Binding -->
-<button [disabled]="isDisable">My button</button><br>     
+<!-- Advance Version -->
 
-<!-- Event Binding -->
-<button (click)="showMessage($event)">Show Message</button>
+<div class="advCounter">
+  <span class="value">{{ actionValue }}</span>
+  <div class="btn">
+    <button (click)="handleAction('plus')">+</button>
+    <button (click)="handleAction('subtract')">-</button>
+    <button (click)="handleAction('reset')">Reset</button>
+  </div>
+</div>
+<br>
 
-<input (input) = "showText($event.target.value)">
-<p>{{userName}}</p>
+<!-- Set & Get through input box with helpof function -->
+ <input type="text" (input)="updateName($event.target.value)">
 
+ <p>{{name}}</p>
 
-<form action="submit" (submit)="handleSubmit($event,input)">
-    <input #input type="text" placeholder="type here">
-    <button>submit</button>
-</form>
-<p>{{submittedText.toUpperCase()}}</p>
+ <!-- Set & Get through input box with only Event -->
+  <input type="text" (input)="city=$event.target.value">
+  {{city}}
+
+<br>
+  <!-- through reference variable/ template variable -->
+   <input #email type="text">
+   <button (click)="getEmail(email.value)">Get Email</button>
+
+   <p>{{emaill}}</p>

@@ -1,0 +1,19 @@
+.counter {
+  align-content: center;
+  align-items: center;
+  width: 100%;
+  background-color: bisque;
+}
+.value {
+  display: flex;
+  justify-content: center;
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+}
+
+.advCounter{margin-top: 3rem;
+    background-color: chartreuse;
+}

@@ -7,24 +7,50 @@ import { Component, signal } from '@angular/core';
   styleUrl: './login.css',
 })
 export class Login {
-  title = signal('login page');
-  abc = '';
-  isDisable: boolean = true;
-
-  showMessage(event: Event) {
-    console.log(event, 'eeeeeeeee');
-    const input = event?.target as HTMLInputElement;
-    console.log(input.value);
+  //beginner version
+  actionValue = 0;
+  city: string='';
+  emaill:string='';
+  add() {
+    this.actionValue++;
   }
 
-  userName = '';
-  showText(value: string) {
-    this.userName = value;
+  subtract() {
+    if (this.actionValue > 0) this.actionValue--;
   }
-submittedText='';
-  handleSubmit(e: Event, input: HTMLInputElement) {
-    e.preventDefault();
-    console.log("Form Submitted");
-    this.submittedText = input.value;
+  reset() {
+    this.actionValue = 0;
+  }
+
+  //Advance Version
+  // handle only with one function
+
+  handleAction(action: string){
+    if(action=='plus'){
+      this.actionValue++;
+    }
+    else if(action=='subtract'){
+      if(this.actionValue>0){
+        this.actionValue--;
+      }
+    }
+    else{
+      this.actionValue=0;
+    }
+  }
+
+// Set & Get through input box
+
+name:string='';
+  updateName(value: any){
+    this.name = value;
+  }
+
+
+  //through reference variable
+  getEmail(value:string){
+    this.emaill= value;
   }
 }
+
+
