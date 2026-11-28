@@ -75,5 +75,8 @@ Calling all functions separately is good.
 but if you don't want seperately then use all in 1 function with conditional logic
 
 ## Set & Get
-
 Setting value in Input and getting parallely through function & through event.target.value & through reference variable #ref
+
+## Control FLow
+These are Angular build-in control-flow syntax @if, @else, @for, @switch.
+Used in HTML templates to control what gets rendered.

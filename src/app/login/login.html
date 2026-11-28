@@ -19,20 +19,35 @@
     <button (click)="handleAction('reset')">Reset</button>
   </div>
 </div>
-<br>
+<br />
 
 <!-- Set & Get through input box with helpof function -->
- <input type="text" (input)="updateName($event.target.value)">
+<input type="text" (input)="updateName($event.target.value)" />
 
- <p>{{name}}</p>
+<p>{{ name }}</p>
 
- <!-- Set & Get through input box with only Event -->
-  <input type="text" (input)="city=$event.target.value">
-  {{city}}
+<!-- Set & Get through input box with only Event -->
+<input type="text" (input)="city = $event.target.value" />
+{{ city }}
 
-<br>
-  <!-- through reference variable/ template variable -->
-   <input #email type="text">
-   <button (click)="getEmail(email.value)">Get Email</button>
+<br />
+<!-- through reference variable/ template variable -->
+<input #email type="text" />
+<button (click)="getEmail(email.value)">Get Email</button>
 
-   <p>{{emaill}}</p>
+<p>{{ emaill }}</p>
+
+<br />
+
+<!-- COntrol Flow -->
+<input type="number" placeholder="Enter your age" (input)="age = $any($event.target).value" />
+
+@if (age > 60) {
+  <p>Old</p>
+} @else if (age > 25) {
+  <p>Adult</p>
+} @else if (age > 18) {
+  <p>Young</p>
+} @else if (age >= 0) {
+  <p>Teenager / Child</p>
+}

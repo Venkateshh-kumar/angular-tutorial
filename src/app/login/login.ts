@@ -9,8 +9,9 @@ import { Component, signal } from '@angular/core';
 export class Login {
   //beginner version
   actionValue = 0;
-  city: string='';
-  emaill:string='';
+  city: string = '';
+  emaill: string = '';
+  age: number = 0;
   add() {
     this.actionValue++;
   }
@@ -25,32 +26,27 @@ export class Login {
   //Advance Version
   // handle only with one function
 
-  handleAction(action: string){
-    if(action=='plus'){
+  handleAction(action: string) {
+    if (action == 'plus') {
       this.actionValue++;
-    }
-    else if(action=='subtract'){
-      if(this.actionValue>0){
+    } else if (action == 'subtract') {
+      if (this.actionValue > 0) {
         this.actionValue--;
       }
-    }
-    else{
-      this.actionValue=0;
+    } else {
+      this.actionValue = 0;
     }
   }
 
-// Set & Get through input box
+  // Set & Get through input box
 
-name:string='';
-  updateName(value: any){
+  name: string = '';
+  updateName(value: any) {
     this.name = value;
   }
 
-
   //through reference variable
-  getEmail(value:string){
-    this.emaill= value;
+  getEmail(value: string) {
+    this.emaill = value;
   }
 }
-
-
