@@ -49,4 +49,31 @@ export class Login {
   getEmail(value: string) {
     this.emaill = value;
   }
+
+  //@for loop
+  items = ['apple','ball','cat','dog']
+
+  //@for loop for object structure
+  users = [
+    {
+      id:101,
+      name: 'Alok'
+    },
+    {
+      id:102,
+      name: 'Mani'
+    },
+    {
+      id:103,
+      name: 'Ravi'
+    },
+  ]
+
+  removeItem(index:number){
+    this.users.splice(index,1)
+  }
+
+
+
+  numbers = [1,2,3,4,5,6,7,8,9,10]
 }

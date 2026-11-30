@@ -51,3 +51,25 @@
 } @else if (age >= 0) {
   <p>Teenager / Child</p>
 }
+
+
+<!-- For loop -->
+
+@for(item of items; track $index){
+  <p>{{$index+1}}. {{item}}</p>
+}
+
+@for(user of users; track user.id; let i = $index){
+  <p>Name - {{user.name}}</p>
+  <button (click)="removeItem(i)">Delete</button>
+}
+
+<br>
+@for(number of numbers; track $index; let i = $index){
+    @if(number % 2 == 0){
+      <p>{{number}}- EVEN</p>
+    }
+    @else{
+      {{number}} - ODD
+    }
+  }
