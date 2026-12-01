@@ -1,8 +1,14 @@
-<h1>My name is {{name}}</h1>
+<div
+  class="d-flex"
+  style="display: flex; justify-content: center; border: 2px solid red; min-height: 50vh"
+>
+  <app-counter></app-counter>
+</div>
+<h1>My name is {{ name }}</h1>
 <button (click)="clickthis($event)">Click here</button>
 <button (click)="setToZero($event)">Click here</button>
 
-<p>{{count}}</p>
-<p>{{isAdmin? `Welcome ${name}` : `Welcome user`}}</p>
-<p>{{isAdmin? `Welcome ${myName()}` : `Welcome user`}}</p>
+<p>{{ count }}</p>
+<p>{{ isAdmin ? `Welcome ${name}` : `Welcome user` }}</p>
+<p>{{ isAdmin ? `Welcome ${myName()}` : `Welcome user` }}</p>
 <app-login></app-login>

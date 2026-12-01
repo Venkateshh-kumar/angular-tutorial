@@ -1,0 +1,38 @@
+import { Component, computed, signal } from '@angular/core';
+
+@Component({
+  selector: 'app-counter',
+  imports: [],
+  templateUrl: './counter.html',
+  styleUrl: './counter.css',
+})
+export class Counter {
+  count = signal(0);
+
+  increment() {
+    this.count.update((c) => c + 1);
+  }
+  decrement() {
+    if(this.count() > 0){
+    this.count.update((c) => c - 1);
+
+    }
+  }
+  reset() {
+    this.count.set(0);
+  }
+
+  numbers = signal<number[]>([10,20,30,40,50]);
+  directUpdate(){
+    this.numbers.update(arr => arr.map(num=> num * 2))
+  }
+  addNumber(){
+    this.numbers.update(arr=> [...arr,60,70])
+  }
+  doubleUpdate = computed<number[]>(()=> this.numbers().map(num=> num*2));
+
+  firstName = signal<string>('Venkatesh');
+  lastName = signal<string>('Kumar');
+
+  fullName = computed<string>(()=>`${this.firstName()} ${this.lastName()}`)
+}

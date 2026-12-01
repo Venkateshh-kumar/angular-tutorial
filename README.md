@@ -80,3 +80,14 @@ Setting value in Input and getting parallely through function & through event.ta
 ## Control FLow
 These are Angular build-in control-flow syntax @if, @else, @for, @switch.
 Used in HTML templates to control what gets rendered.
+
+## Signal
+Signal is a special container that stores a value and notifies Angular when that value changes.
+Signal has 2 types: 1. Set() 2. Update()
+1. Set(): use to set value directly
+2. Update(): is used to update the signal() value based on it's current value. Whenever you call update(), Angular executes the provided callback and stores the returned value in the Signal.
+
+## Computed
+This is read-only. It automatically tracks the dependent signal. Derives a value initially.
+Signal: store
+Computed: calculate

@@ -1,0 +1,26 @@
+<p>counter works!</p>
+
+<div class="counter" style="display: flex; justify-content: center; padding: 0.5rem">
+  {{ count() }}
+</div>
+
+<div class="btn">
+  <button (click)="increment()">+</button>
+  <button (click)="decrement()">-</button>
+  <button (click)="reset()">Reset</button>
+</div>
+
+<br />
+<div class="updateContainer">
+  {{ numbers() }}
+  <button (click)="directUpdate()">Direct Update</button>
+  <button (click)="addNumber()">Direct Update</button>
+</div>
+
+<!-- computed -->
+<button (click)="doubleUpdate()">Direct Update</button>
+{{ doubleUpdate() }}
+
+<!-- If you want to show the doubleArray value on every click of button then need to use update(), here it will give the signal and update after every signal -->
+
+<h2>{{fullName()}}</h2>
