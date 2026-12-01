@@ -1,4 +1,4 @@
-import { Component, computed, signal } from '@angular/core';
+import { Component, computed, effect, signal } from '@angular/core';
 
 @Component({
   selector: 'app-counter',
@@ -9,6 +9,11 @@ import { Component, computed, signal } from '@angular/core';
 export class Counter {
   count = signal(0);
 
+  constructor(){
+    effect(()=>{
+      console.log(this.count());    //on every event effect callback is getting called because the dependent signal has chnaged
+    })
+  }
   increment() {
     this.count.update((c) => c + 1);
   }
@@ -35,4 +40,5 @@ export class Counter {
   lastName = signal<string>('Kumar');
 
   fullName = computed<string>(()=>`${this.firstName()} ${this.lastName()}`)
+
 }

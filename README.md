@@ -91,3 +91,7 @@ Signal has 2 types: 1. Set() 2. Update()
 This is read-only. It automatically tracks the dependent signal. Derives a value initially.
 Signal: store
 Computed: calculate
+
+## Effect
+called inside a component constructor. Used as side effect.
+Effect get calls on initialization of component and then on every event the dependent signal calls the effect(()=>{}) callback
