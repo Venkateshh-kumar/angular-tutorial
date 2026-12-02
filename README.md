@@ -95,3 +95,9 @@ Computed: calculate
 ## Effect
 called inside a component constructor. Used as side effect.
 Effect get calls on initialization of component and then on every event the dependent signal calls the effect(()=>{}) callback
+
+## Two-way binding
+Data flow from both side component to template/ template to component.
+When the component value chnage, then UI updates.
+similarly when UI inputs updates then component value changes.
+Conceptually two-way binding combines property binding and event binding.

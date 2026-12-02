@@ -22,12 +22,12 @@
 <br />
 
 <!-- Set & Get through input box with helpof function -->
-<input type="text" (input)="updateName($event.target.value)" />
+<input type="text" (input)="updateName($event.target.value)" placeholder="enter you name" />
 
 <p>{{ name }}</p>
 
 <!-- Set & Get through input box with only Event -->
-<input type="text" (input)="city = $event.target.value" />
+<input type="text" (input)="city = $event.target.value" placeholder="enter you city"/>
 {{ city }}
 
 <br />

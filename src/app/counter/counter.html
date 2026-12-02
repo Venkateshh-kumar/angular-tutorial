@@ -23,4 +23,23 @@
 
 <!-- If you want to show the doubleArray value on every click of button then need to use update(), here it will give the signal and update after every signal -->
 
-<h2>{{fullName()}}</h2>
+<h2>{{ fullName() }}</h2>
+
+<!-- Two way Binding -->
+<p>Two way Binding :</p>
+<input type="text" [value]="showText()" (input)="showText.set($event.target.value)" />
+{{ showText() }}
+
+<br /><br />
+<input
+  type="text"
+  [value]="user().fname"
+  (input)="updateName($event.target.value)"
+  placeholder="enter name"
+/>
+
+<p>updated name: {{ user().fname }}</p>
+
+<button (click)="updateAge()">Increase Age</button>
+
+{{ user().age }}
